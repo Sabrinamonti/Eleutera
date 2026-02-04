@@ -22,10 +22,33 @@ class _LoginPageState extends State<LoginPage> {
 
   @override
   Widget build(BuildContext context) {
-    const bg = Color(0xFF0E0E0E);
-    const orange = Color(0xFFFF8A00);
-    const orangeShadow = Color(0xFFFFC266);
-    const textGrey = Color(0xFFB8B8B8);
+    const bg = Color(0xFF171717); 
+    const orange = Color(0xFFF37927);
+    const orangeShadow = Color.fromARGB(255, 30, 26, 21);
+    const textGrey = Color(0xFFFCFBF0);
+    //primary colors
+    //const vividtangelo = Color(0xFFF37927);
+    //const royalorange = Color(0xFFF89F42);
+    //const floralwhite = Color(0xFFFCFBF0);
+    //const espressobrown = Color(0xFF282224);
+    //secondary colors
+    //const mustardyellow = Color(0xFFFFB81C);
+    //const earthybrown = Color(0xFF5D3923);
+    //const lightsand = Color(0xFFF1E2C5);
+    //const lightgray = Color(0xFFF1EEE7);
+    //const forestgreen = Color(0xFF006644);
+    //const turquoiseblue = Color(0xFF00788C);
+    //const mossgreen = Color(0xFF718D2A);
+    //const steelblue = Color(0xFF46505A);
+    //const mistyblue = Color(0xFF9BB7D4);
+    //const mediumcarmine = Color(0xFFB04B25);
+    //const peachorange = Color(0xFFFCCD9D);
+    //const slateblue = Color(0xFF3A75C4);
+    //const olivedrab = Color(0xFF858F1F);
+    //const terrared = Color(0xFFE87552);
+    //const deepred = Color(0xFFB5121B);
+    //const deepteal = Color(0xFF007577);
+    
 
     return Scaffold(
       backgroundColor: bg,
@@ -88,8 +111,8 @@ class _LoginPageState extends State<LoginPage> {
               GradientShadowButton(
                 text: 'Continue',
                 onTap: () {},
-                width: 170,
-                height: 44,
+                width: 300,
+                height: 40,
                 frontColor: orange,
                 shadowColor: orangeShadow,
                 textColor: Colors.white,
@@ -151,6 +174,43 @@ class _LoginPageState extends State<LoginPage> {
               ),
 
               const SizedBox(height: 20),
+
+              GestureDetector(
+  onTap: () {
+
+  },
+  child: Container(
+    padding: const EdgeInsets.all(4),
+    decoration: BoxDecoration(
+      color: orange, // capa externa
+      borderRadius: BorderRadius.circular(40),
+    ),
+    child: Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: Color(0xFFFDB71D), // capa intermedia
+        borderRadius: BorderRadius.circular(40),
+      ),
+      child: Container(
+        padding: const EdgeInsets.symmetric(
+          vertical: 14,
+          horizontal: 32,
+        ),
+        decoration: BoxDecoration(
+          color: Colors.orange.shade400, // centro
+          borderRadius: BorderRadius.circular(40),
+        ),
+        child: const Text(
+          'Program a New Route',
+          style: TextStyle(
+            color: Colors.black,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    ),
+  ),
+),
             ],
           ),
         ),
