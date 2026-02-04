@@ -25,7 +25,7 @@ class GradientShadowButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return SizedBox(
       width: width,
-      height: height + 6, // espacio para la “sombra”
+      height: height*1.16, // espacio para la “sombra”
       child: Stack(
         alignment: Alignment.center,
         children: [
@@ -36,9 +36,14 @@ class GradientShadowButton extends StatelessWidget {
               width: width,
               height: height,
               decoration: BoxDecoration(
-                color: shadowColor,
-                borderRadius: BorderRadius.circular(28),
-              ),
+  color: Color(0XFFF37A27),
+  borderRadius: BorderRadius.only(
+    topLeft: Radius.circular(height*0.45),
+    topRight: Radius.circular(height*0.45),
+    bottomLeft: Radius.circular(height*0.76),
+    bottomRight: Radius.circular(height*0.76),
+  ),
+),
             ),
           ),
 
@@ -46,15 +51,19 @@ class GradientShadowButton extends StatelessWidget {
           Positioned(
             top: 0,
             child: InkWell(
-              borderRadius: BorderRadius.circular(28),
+              borderRadius: BorderRadius.circular(height*0.76),
               onTap: onTap,
               child: Container(
                 width: width,
                 height: height,
                 decoration: BoxDecoration(
-                  color: frontColor,
-                  borderRadius: BorderRadius.circular(28),
-                ),
+  color: Color(0xffFDB71D),
+  borderRadius: BorderRadius.circular(height*0.76),
+  border: Border.all(
+    color: Color(0xffF9A044),
+    width: height*0.11,
+  ),
+),
                 alignment: Alignment.center,
                 child: Text(
                   text,
