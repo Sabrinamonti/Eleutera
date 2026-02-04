@@ -88,8 +88,8 @@ class _LoginPageState extends State<LoginPage> {
               GradientShadowButton(
                 text: 'Continue',
                 onTap: () {},
-                width: 170,
-                height: 44,
+                width: 300,
+                height: 40,
                 frontColor: orange,
                 shadowColor: orangeShadow,
                 textColor: Colors.white,
@@ -151,6 +151,43 @@ class _LoginPageState extends State<LoginPage> {
               ),
 
               const SizedBox(height: 20),
+
+              GestureDetector(
+  onTap: () {
+
+  },
+  child: Container(
+    padding: const EdgeInsets.all(4),
+    decoration: BoxDecoration(
+      color: orange, // capa externa
+      borderRadius: BorderRadius.circular(40),
+    ),
+    child: Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: Color(0xFFFDB71D), // capa intermedia
+        borderRadius: BorderRadius.circular(40),
+      ),
+      child: Container(
+        padding: const EdgeInsets.symmetric(
+          vertical: 14,
+          horizontal: 32,
+        ),
+        decoration: BoxDecoration(
+          color: Colors.orange.shade400, // centro
+          borderRadius: BorderRadius.circular(40),
+        ),
+        child: const Text(
+          'Program a New Route',
+          style: TextStyle(
+            color: Colors.black,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    ),
+  ),
+),
             ],
           ),
         ),
